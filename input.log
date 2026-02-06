@@ -1,0 +1,137 @@
+[2025-07-08_21-21-05 +0530] 
+Common Data: {"event.build":"consumer","event.product_language":"en_US","source.name":"Desktop Application","source.version":"1.0.12345"}
+[2025-07-08_21-21-05 +0530] 
+{
+    "content.id": "0",
+    "event.category": "DESKTOP",
+    "event.context_sequence": "1",
+    "event.subcategory": "SessionGUID",
+    "event.type": "7f9ebac9-196f-4557-82d1-2b6aaccec0fd",
+    "event.workflow": "Feature_Tracking"
+}
+[2025-07-08_21-21-05 +0530] 
+{
+    "content.id": "0",
+    "event.category": "DESKTOP",
+    "event.context_sequence": "2",
+    "event.subcategory": "DeviceUUID",
+    "event.type": "0d9f62c7-4b6d-46dd-8c38-cff00cff5cae",
+    "event.workflow": "User_Actions"
+}
+[2025-07-08_21-21-05 +0530] 
+{
+    "content.id": "0",
+    "event.category": "DESKTOP",
+    "event.context_sequence": "3",
+    "event.subcategory": "Feature_Enabled",
+    "event.type": "True",
+    "event.workflow": "Settings"
+}
+[2025-07-08_21-21-05 +0530] 
+{
+    "content.id": "0",
+    "event.category": "DESKTOP",
+    "event.context_sequence": "4",
+    "event.subcategory": "UserSubscriptionStatus",
+    "event.type": "PREMIUM",
+    "event.workflow": "Analytics_Events"
+}
+[2025-07-08_21-21-05 +0530] 
+{
+    "content.id": "0",
+    "event.category": "DESKTOP",
+    "event.context_sequence": "5",
+    "event.subcategory": "Document_Open",
+    "event.type": "PDFDocument",
+    "event.workflow": "Document_Operations"
+}
+[2025-07-08_21-21-05 +0530] 
+{
+    "content.id": "0",
+    "event.category": "DESKTOP",
+    "event.context_sequence": "6",
+    "event.subcategory": "ProvisioningStatus",
+    "event.type": "PROVISIONED",
+    "event.workflow": "Analytics_Events"
+}
+[2025-07-08_21-21-05 +0530] 
+{
+    "content.id": "0",
+    "event.category": "DESKTOP",
+    "event.context_sequence": "7",
+    "event.subcategory": "Feature_Enabled",
+    "event.type": "True",
+    "event.workflow": "Search_Feature"
+}
+[2025-07-08_21-21-05 +0530] 
+{
+    "content.id": "0",
+    "event.category": "DESKTOP",
+    "event.context_sequence": "8",
+    "event.subcategory": "Experiment_Status",
+    "event.type": "Control_Group",
+    "event.workflow": "Tutorial_System"
+}
+[2025-07-08_21-21-05 +0530] 
+{
+    "content.id": "0",
+    "event.category": "DESKTOP",
+    "event.context_sequence": "9",
+    "event.subcategory": "View_Created",
+    "event.type": "HomeView",
+    "event.workflow": "Navigation"
+}
+[2025-07-08_21-21-05 +0530] 
+{
+    "content.id": "0",
+    "event.category": "DESKTOP",
+    "event.context_sequence": "10",
+    "event.subcategory": "Card_Shown",
+    "event.type": "WelcomeCard",
+    "event.workflow": "Tutorial_System"
+}
+[2025-07-08_21-21-20 +0530] 
+{
+    "content.id": "0",
+    "event.category": "DESKTOP",
+    "event.context_sequence": "11",
+    "event.subcategory": "Button_Clicked",
+    "event.type": "HelpButton",
+    "event.workflow": "User_Actions"
+}
+[2025-07-08_21-21-25 +0530] 
+{
+    "content.id": "0",
+    "event.category": "DESKTOP",
+    "event.context_sequence": "12",
+    "event.subcategory": "Video_Clicked",
+    "event.type": "Tutorial_Video_Intro",
+    "event.workflow": "Tutorial_System"
+}
+[2025-07-08_21-21-32 +0530] 
+{
+    "content.id": "0",
+    "event.category": "DESKTOP",
+    "event.context_sequence": "13",
+    "event.subcategory": "Video_Clicked",
+    "event.type": "Tutorial_Video_Features",
+    "event.workflow": "Tutorial_System"
+}
+[2025-07-08_21-21-40 +0530] 
+{
+    "content.id": "0",
+    "event.category": "DESKTOP",
+    "event.context_sequence": "14",
+    "event.subcategory": "Export_Clicked",
+    "event.type": "ExportPDF",
+    "event.workflow": "Document_Operations"
+}
+[2025-07-08_21-22-02 +0530] 
+{
+    "content.id": "0",
+    "event.category": "DESKTOP",
+    "event.context_sequence": "15",
+    "event.subcategory": "Dialog_Closed",
+    "event.type": "HelpDialog",
+    "event.workflow": "User_Actions"
+}
